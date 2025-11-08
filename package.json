@@ -1,0 +1,30 @@
+{
+  "name": "orxan-bekirov",
+  "version": "1.0.0",
+  "description": "Bu bir testdir",
+  "keywords": [
+    "sinaq",
+    "paket"
+  ],
+  "license": "ISC",
+  "author": "Orxan Bekirov",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "orxan": "echo 'menim adim orxandir'",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "mongoose": "^8.19.3",
+    "nodemailer": "^7.0.10",
+    "simple-is": "^0.2.0"
+  },
+  "devDependencies": {
+    "webpack-cli": "^6.0.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OrxanBekirov/orxan-bekirov-yeniproject.git"
+  }
+}
